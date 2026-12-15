@@ -849,7 +849,7 @@ module.exports = {
     aliases: ["uptime", "status", "sysinfo"],
     version: "3.0",
     author: "MOHAMMAD AKASH",
-    role: 0,
+    role: 2,
     category: "system",
     shortDescription: "Display system status in Windows 11 style"
   },
