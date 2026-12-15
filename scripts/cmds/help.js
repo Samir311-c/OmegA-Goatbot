@@ -152,10 +152,10 @@ module.exports = {
 ┃ ✦ 🔒 = Admin Only
 ┃ ✦ 🌐 = Everyone
 ┃ ✦ Use: ${prefix}help [command]
-┃ ✦ Owner: 𝗡𝗜𝗥𝗭𝗢𝗡
+┃ ✦ Owner: 𓆩 RY SAMIR 𓆪
 ╰━━━━━━━━━━━━━━━━━━━━━━╯
 
-✦ ━━━━━ 𝗡𝗜𝗥𝗭𝗢𝗡 𝗕𝗢𝗧 ━━━━━ ✦`;
+✦ ━━━━━ 𓆩 SAMIR Chat Bot𓆪 ━━━━━ ✦`;
 
     // Random GIF
     const gifURLs = [
